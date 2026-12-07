@@ -27,13 +27,6 @@ Every file is listed in [MANIFEST.tsv](MANIFEST.tsv) with its size and SHA-256. 
 | <a href="two-handed-axe"><img src="previews/two-handed-axe.jpg" width="160" alt="Two-Handed Axe"></a><br><b><a href="two-handed-axe">Two-Handed Axe</a></b><br><sub>by nisu · <a href="https://opengameart.org/content/two-handed-axe">source</a></sub> | <a href="urho"><img src="previews/urho.gif" width="160" alt="Urho"></a><br><b><a href="urho">Urho</a></b><br><sub>by Modanung · <a href="https://opengameart.org/content/urho">source</a></sub> | <a href="very-low-poly-and-texture-tree"><img src="previews/very-low-poly-and-texture-tree.jpg" width="160" alt="Very low poly and texture tree"></a><br><b><a href="very-low-poly-and-texture-tree">Very low poly and texture tree</a></b><br><sub>by carlosjorgereis · <a href="https://opengameart.org/content/very-low-poly-and-texture-tree">source</a></sub> | <a href="viking-axe-0"><img src="previews/viking-axe-0.png" width="160" alt="Viking Axe"></a><br><b><a href="viking-axe-0">Viking Axe</a></b><br><sub>by Gar5546x · <a href="https://opengameart.org/content/viking-axe-0">source</a></sub> |
 | <a href="viking-helmet-0"><img src="previews/viking-helmet-0.jpg" width="160" alt="Viking Helmet"></a><br><b><a href="viking-helmet-0">Viking Helmet</a></b><br><sub>by nisu · <a href="https://opengameart.org/content/viking-helmet-0">source</a></sub> | <a href="windmill-4"><img src="previews/windmill-4.png" width="160" alt="Windmill"></a><br><b><a href="windmill-4">Windmill</a></b><br><sub>by luke1985 · <a href="https://opengameart.org/content/windmill-4">source</a></sub> | <a href="wood-modular-building-pieces"><img src="previews/wood-modular-building-pieces.png" width="160" alt="Wood Modular Building Pieces"></a><br><b><a href="wood-modular-building-pieces">Wood Modular Building Pieces</a></b><br><sub>by tiko479 · <a href="https://opengameart.org/content/wood-modular-building-pieces">source</a></sub> |  |
 
-### Not copied here
-
-These files are over GitHub's 100 MB limit; get them from OpenGameArt:
-
-- `simple-palm-tree-by-sketcherskt/palmtree/palmtree.blend` (174.6 MB), from [Simple Palm Tree by sketcherskt](https://opengameart.org/content/simple-palm-tree-by-sketcherskt)
-- `simple-palm-tree-by-sketcherskt/palmtree/palmtree.obj` (208.8 MB), from [Simple Palm Tree by sketcherskt](https://opengameart.org/content/simple-palm-tree-by-sketcherskt)
-
 ---
 
 Kept up to date by this repository's own [update workflow](.github/workflows/update.yml), with code and plan from [cc0-mirror](https://github.com/zuujis-cc0/cc0-mirror). Something wrong? [Open an issue there](https://github.com/zuujis-cc0/cc0-mirror/issues/new) or use the [private report form](https://games.zuujis.com/report).
